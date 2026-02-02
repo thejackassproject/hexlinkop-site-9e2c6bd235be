@@ -1,0 +1,64 @@
+---
+import Layout from '../layouts/Layout.astro';
+import C67ca1d from '../components/ui/C67ca1d.tsx';
+import D6b9f from '../components/ui/D6b9f.tsx';
+import Dcc383 from '../components/ui/Dcc383.tsx';
+import E18384 from '../components/ui/E18384.tsx';
+import Ddd77cf from '../components/ui/Ddd77cf.tsx';
+import Ab90b from '../components/ui/Ab90b.tsx';
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bestvpnservices.net/#website",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services",
+      "description": "A site that sells vpn services by comparing the top best vpn services.",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bestvpnservices.net/#organization",
+      "name": "Best VPN Services",
+      "url": "https://bestvpnservices.net",
+      "description": "A site that sells vpn services by comparing the top best vpn services."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bestvpnservices.net#webpage",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services | Top VPN Providers Compared",
+      "description": "Discover the best VPN services with our expert comparisons. Protect your privacy, secure your data, and compare top VPN providers for unbeatable deals.",
+      "isPartOf": {
+        "@id": "https://bestvpnservices.net/#website"
+      },
+      "about": {
+        "@id": "https://bestvpnservices.net/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+};
+
+---
+
+<Layout
+  
+  title="Best VPN Services | Top VPN Providers Compared"
+  description="Discover the best VPN services with our expert comparisons. Protect your privacy, secure your data, and compare top VPN providers for unbeatable deals."
+  keywords={["best VPN services", "top VPN providers", "VPN comparisons", "online security", "privacy protection"]}
+  ogTitle="Best VPN Services - Compare Top VPNs Now"
+  ogDescription="Unlock online freedom with the best VPN services. Compare providers, secure your connection, and enjoy privacy like never before. Start today!"
+  ogImage="https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/60d9a145-957f-40b9-b43b-cd0bb3feb000/public"
+  canonical="https://bestvpnservices.net/"
+  schema={schemaData}
+>
+  <D6b9f client:load currentPath="/" activeLinkStyle="bold" transition:persist="nav" />
+  <C67ca1d client:load adId="ac7e0d09-d372-4a51-ae37-8165a9cebf9a" placement="header" />
+  <Dcc383 client:load />
+  <E18384 client:load />
+  <Ddd77cf client:load />
+  <C67ca1d client:load adId="8cbedd05-a13d-4bfa-b10a-76c7a9c76de3" placement="footer" />
+  <Ab90b client:load transition:persist="footer" />
+</Layout>

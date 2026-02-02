@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-02-02T14:38:11.287014",
+  "site_id": "site-9e2c6bd235be",
+  "cloudflare_enabled": true,
+  "images": {
+    "pages": [
+      {
+        "id": "60d9a145-957f-40b9-b43b-cd0bb3feb000",
+        "filename": "encrypted-data-vpn-server.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/60d9a145-957f-40b9-b43b-cd0bb3feb000/public",
+        "category": "pages",
+        "uploaded_at": "2026-02-02T14:36:37.909310",
+        "metadata": {
+          "alt": "Secure VPN Server with Encrypted Data - Best VPN Services",
+          "placeholder": "IMAGE_PLACEHOLDER:hero-bg",
+          "block": "Hero01",
+          "type": "hero-bg",
+          "folder": "pages",
+          "filename": "encrypted-data-vpn-server.jpg"
+        }
+      },
+      {
+        "id": "059c1b10-836e-4e13-67c0-8b43dd229b00",
+        "filename": "vpn-encrypted-interface.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/059c1b10-836e-4e13-67c0-8b43dd229b00/public",
+        "category": "pages",
+        "uploaded_at": "2026-02-02T14:36:45.427376",
+        "metadata": {
+          "alt": "Secure VPN Encrypted Connection on Laptop - Best VPN Services",
+          "placeholder": "IMAGE_PLACEHOLDER:hero-bg",
+          "block": "Hero01",
+          "type": "hero-bg",
+          "folder": "pages",
+          "filename": "vpn-encrypted-interface.jpg"
+        }
+      },
+      {
+        "id": "142243be-07ec-42c6-a4b7-bbda7ffc1000",
+        "filename": "secure-vpn-interface.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/142243be-07ec-42c6-a4b7-bbda7ffc1000/public",
+        "category": "pages",
+        "uploaded_at": "2026-02-02T14:36:52.671318",
+        "metadata": {
+          "alt": "Secure VPN Network Interface on Laptop - Best VPN Services",
+          "placeholder": "IMAGE_PLACEHOLDER:hero-bg",
+          "block": "Hero01",
+          "type": "hero-bg",
+          "folder": "pages",
+          "filename": "secure-vpn-interface.jpg"
+        }
+      }
+    ],
+    "blog": [
+      {
+        "id": "66451d0b-be21-423c-ed11-6904fd206000",
+        "filename": "author-avatar.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/66451d0b-be21-423c-ed11-6904fd206000/public",
+        "category": "blog",
+        "uploaded_at": "2026-02-02T14:36:57.422718",
+        "metadata": {
+          "type": "author",
+          "site": "Best VPN Services",
+          "folder": "blog",
+          "filename": "author-avatar.jpg"
+        }
+      },
+      {
+        "id": "9c3096b9-8440-4bd1-34a0-f4b8657bab00",
+        "filename": "top-10-vpn-speed-tests-fastest-providers-for-2023.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/9c3096b9-8440-4bd1-34a0-f4b8657bab00/public",
+        "category": "blog",
+        "uploaded_at": "2026-02-02T14:38:10.135502Z",
+        "metadata": {
+          "type": "article_cover",
+          "article": "top-10-vpn-speed-tests-fastest-providers-for-2023",
+          "folder": "blog"
+        }
+      },
+      {
+        "id": "5625fa68-5e8a-472f-f784-8a52882b4a00",
+        "filename": "best-vpns-for-remote-work-top-5-secure-solutions-2024.jpg",
+        "url": "https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/5625fa68-5e8a-472f-f784-8a52882b4a00/public",
+        "category": "blog",
+        "uploaded_at": "2026-02-02T14:38:01.016071Z",
+        "metadata": {
+          "type": "article_cover",
+          "article": "best-vpns-for-remote-work-top-5-secure-solutions-2024",
+          "folder": "blog"
+        }
+      }
+    ],
+    "logo": [],
+    "protected": [
+      "favicon.svg",
+      "favicon.ico",
+      "favicon-16x16.png",
+      "favicon-32x32.png",
+      "android-chrome-192x192.png",
+      "android-chrome-512x512.png",
+      "apple-touch-icon.png",
+      "icon-192x192.png",
+      "icon-512x512.png",
+      "site.webmanifest"
+    ]
+  }
+}

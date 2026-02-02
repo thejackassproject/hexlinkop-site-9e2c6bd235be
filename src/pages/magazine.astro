@@ -1,0 +1,77 @@
+---
+// Enable SSR for blog listing page
+export const prerender = false;
+
+import { createSupabaseClient } from '../lib/supabase';
+import Layout from '../layouts/Layout.astro';
+import D6b9f from '../components/ui/D6b9f.tsx';
+import Ab90b from '../components/ui/Ab90b.tsx';
+
+
+
+import C67ca1d from "../components/ui/C67ca1d.tsx";
+import S6cdd from "../components/ui/S6cdd.tsx";
+
+// Get pagination and search params
+const url = new URL(Astro.request.url);
+const page = parseInt(url.searchParams.get('page') || '1');
+const searchQuery = url.searchParams.get('search') || '';
+const perPage = 12;
+
+// Create Supabase client with Cloudflare runtime
+console.log('[Blog Listing] Fetching articles from database...');
+const { client: supabase, websiteId } = createSupabaseClient(Astro.locals.runtime);
+
+// Build query
+let query = supabase
+  .from('hexlink_blog_posts')
+  .select('*', { count: 'exact' })
+  .eq('website_id', websiteId)
+  .eq('status', 'published')
+  .order('published_at', { ascending: false });
+
+// Apply search filter if provided
+if (searchQuery) {
+  query = query.or(`title.ilike.%${searchQuery}%,excerpt.ilike.%${searchQuery}%,content_markdown.ilike.%${searchQuery}%`);
+}
+
+// Apply pagination
+const from = (page - 1) * perPage;
+const to = from + perPage - 1;
+query = query.range(from, to);
+
+const { data: articles, error, count } = await query;
+
+if (error) {
+  console.error('[Blog Listing] Error fetching articles:', error);
+}
+
+console.log('[Blog Listing] Found', count || 0, 'total articles');
+
+// Format articles for display
+const formattedArticles = (articles || []).map(article => ({
+  slug: `/magazine/${article.slug}`,
+  title: article.title,
+  excerpt: article.excerpt,
+  coverImage: article.cover_image_path,
+  author: {
+    name: article.author_name,
+    role: article.author_role,
+    avatar: article.author_avatar_path,
+  },
+  date: new Date(article.published_at).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+  }),
+  category: article.category || 'Article',
+  readTime: `${article.reading_time_minutes || 5} min read`,
+}));
+
+// Calculate pagination
+const totalPages = Math.ceil((count || 0) / perPage);
+const hasPrevPage = page > 1;
+const hasNextPage = page < totalPages;
+
+// Fetch ad data if ads are provided
+const adDataMap = new Map();

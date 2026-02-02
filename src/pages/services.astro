@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import C67ca1d from '../components/ui/C67ca1d.tsx';
+import D6b9f from '../components/ui/D6b9f.tsx';
+import E563f from '../components/ui/E563f.tsx';
+import V7af4 from '../components/ui/V7af4.tsx';
+import D6cd05 from '../components/ui/D6cd05.tsx';
+import D28183a from '../components/ui/D28183a.tsx';
+import Ab90b from '../components/ui/Ab90b.tsx';
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bestvpnservices.net/#website",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services",
+      "description": "A site that sells vpn services by comparing the top best vpn services.",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bestvpnservices.net/#organization",
+      "name": "Best VPN Services",
+      "url": "https://bestvpnservices.net",
+      "description": "A site that sells vpn services by comparing the top best vpn services."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bestvpnservices.net/services#webpage",
+      "url": "https://bestvpnservices.net/services",
+      "name": "VPN Services | Best VPN Providers & Plans",
+      "description": "Explore our VPN services with the best providers. Get fast, secure connections, unlimited bandwidth, and expert support for all your online needs.",
+      "isPartOf": {
+        "@id": "https://bestvpnservices.net/#website"
+      },
+      "about": {
+        "@id": "https://bestvpnservices.net/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bestvpnservices.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "VPN Services",
+          "item": "https://bestvpnservices.net/services"
+        }
+      ]
+    }
+  ]
+};
+
+---
+
+<Layout
+  
+  title="VPN Services | Best VPN Providers & Plans"
+  description="Explore our VPN services with the best providers. Get fast, secure connections, unlimited bandwidth, and expert support for all your online needs."
+  keywords={["VPN services", "VPN providers", "secure VPN plans", "internet privacy", "fast VPN connections"]}
+  ogTitle="Best VPN Services - Secure Your Internet"
+  ogDescription="Choose from the best VPN services to protect your online activities. Fast speeds, strong encryption, and global access await you!"
+  ogImage="https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/60d9a145-957f-40b9-b43b-cd0bb3feb000/public"
+  canonical="https://bestvpnservices.net/services"
+  schema={schemaData}
+>
+  <D6b9f client:load currentPath="/services" activeLinkStyle="bold" transition:persist="nav" />
+  <C67ca1d client:load adId="ac7e0d09-d372-4a51-ae37-8165a9cebf9a" placement="header" />
+  <E563f client:load />
+  <V7af4 client:load />
+  <D6cd05 client:load />
+  <D28183a client:load />
+  <C67ca1d client:load adId="8cbedd05-a13d-4bfa-b10a-76c7a9c76de3" placement="footer" />
+  <Ab90b client:load transition:persist="footer" />
+</Layout>
